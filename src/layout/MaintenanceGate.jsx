@@ -18,7 +18,10 @@ export default function MaintenanceGate() {
 
   if (isLoading) {
     return (
-      <PageLoader imageSrc={houseConstructionLoader} className="items-center" />
+      <PageLoader
+        imageSrc={houseConstructionLoader}
+        className="h-screen items-center"
+      />
     );
   }
 

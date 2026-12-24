@@ -26,7 +26,7 @@ export default function Services() {
         <PageLoader
           imageSrc={servicesPageLoader}
           message="Loading servicess"
-          className="items-center"
+          className="nav-offset-height items-center"
         />
       ) : !isLoading && error ? (
         <FetchErrorState

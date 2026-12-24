@@ -32,7 +32,7 @@ export default function Projects() {
         <PageLoader
           imageSrc={projectsPageLoader}
           message="Loading projects..."
-          className="items-center"
+          className="nav-offset-height items-center"
         />
       ) : !isLoading && error ? (
         <FetchErrorState

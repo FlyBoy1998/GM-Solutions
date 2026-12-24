@@ -56,6 +56,7 @@ export default function ProjectDetails() {
     <>
       {isLoading ? (
         <PageLoader
+          className="nav-offset-height"
           imageSrc={projectDetailsPageLoader}
           message="Loading project details..."
         />

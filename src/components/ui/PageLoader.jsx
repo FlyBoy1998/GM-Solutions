@@ -4,7 +4,7 @@ export default function PageLoader({
   className = "",
 }) {
   return (
-    <div className={`nav-offset-height flex justify-center ${className}`}>
+    <div className={`flex justify-center ${className}`}>
       <div className="max-w-4xl">
         <p className="sr-only" role="status">
           {message}
